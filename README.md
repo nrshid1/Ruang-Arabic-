@@ -1,6 +1,4 @@
-# Ruang-Arabic-
-<!DOCTYPE html>
-<html lang="id">
+# Ruang Arabic
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
